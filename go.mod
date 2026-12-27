@@ -1,3 +1,3 @@
 module go-uniqlines
 
-go 1.22
+go 1.25
